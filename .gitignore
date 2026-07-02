@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Compiled executables
+variables
+
+# Object files
+*.o
+
+# Executables
+*.out
+*.exe
