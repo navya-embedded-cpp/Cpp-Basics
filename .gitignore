@@ -1,12 +1,10 @@
-# macOS
-.DS_Store
+# Vim
+*.swp
 
 # Compiled executables
 variables
+datatypes
 
-# Object files
-*.o
-
-# Executables
+# Generic executables
 *.out
 *.exe
